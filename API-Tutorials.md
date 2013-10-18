@@ -1,6 +1,6 @@
 ## Basic Test Request
 
-The following example will show you how you can test your connection with the API.
+The following example will show you how you can test your connection with the API. Sample uses a JavaScript request built using jQuery (see [here](http://jquery.com/) for info on jQuery.)
 
 ### 1. Authentication
 
@@ -9,6 +9,8 @@ First, insert your app's <code>appKey</code>.
 <pre><code>var appKey = '[sample_api_key_here]';</code></pre>
 
 Next, your <code>apiKey</code> or <code>accessToken</code> (the latter is obtained after a successful login request with <code>username</code> and <code>password</code>).
+
+### 2. Prepare Code
 
 <pre><code>function testConnection(){
 	$.ajax({
@@ -27,3 +29,5 @@ Next, your <code>apiKey</code> or <code>accessToken</code> (the latter is obtain
 	});
 }
 </code></pre>
+
+## Login Function
