@@ -4,15 +4,13 @@ The following example will show you how you can test your connection with the AP
 
 ### 1. Authentication
 
-First, 
+First, insert your app's <code>appKey</code>.
 
-<pre><code>
-API_KEY = '[sample_api_key_here]';
-REQUEST_URL = 'https://api.social-inertia.com/v4/test';
-</code></pre>
+<pre><code>var appKey = '[sample_api_key_here]';</code></pre>
 
-<pre><code>
-function testConnection(){
+Next, your <code>apiKey</code> or <code>accessToken</code> (the latter is obtained after a successful login request with <code>username</code> and <code>password</code>).
+
+<pre><code>function testConnection(){
 	$.ajax({
 		url: 'https://api.social-inertia.com/v4/test',
 		type: 'get',
