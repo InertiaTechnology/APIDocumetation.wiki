@@ -53,3 +53,7 @@ See [Authentication](Authentication) for more information about API keys.
 ## API Functions
 
 [API functions](functions)
+
+## API Tutorials
+
+For sample API functions, see: [Architecture](wiki/API-Tutorials).
