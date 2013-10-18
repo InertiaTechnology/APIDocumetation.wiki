@@ -1,4 +1,4 @@
-Current Version: v4
+Current Version: **v4**
 
 ## Requests
 All requests are made on a specific API resource:
