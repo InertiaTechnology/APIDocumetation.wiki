@@ -56,4 +56,4 @@ See [Authentication](Authentication) for more information about API keys.
 
 ## API Tutorials
 
-For sample API functions, see: [Architecture](wiki/API-Tutorials).
+For sample API functions, see: [API Tutorials](wiki/API-Tutorials).
