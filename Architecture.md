@@ -1,1 +1,0 @@
-The back-end system of ActOn is built on a LAMP stack running on Amazon cloud servers.
