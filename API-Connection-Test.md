@@ -1,1 +1,0 @@
-The following functions are available for you to test your API connection and login credentials:
