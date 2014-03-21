@@ -57,7 +57,7 @@ Color: green (#7ec247) ![green](http://www.social-inertia.com/images/color-7ec24
 
 | name | type | description |
 |-----|----|-------|
-| url | string | location of audio to be played |
+| url* | string | location of audio to be played |
 
 
 ***
@@ -71,7 +71,7 @@ Color: blue (#)
 | name | type | description |
 |------|------|-------------|
 | toEmail | mixed | (string) email address to send email to. (array) list of email addresses to send to. |
-| toEmailCC | mixed | same as _toEmail_ but puts addresses in CC field |
+| toEmailCC* | mixed | same as _toEmail_ but puts addresses in CC field (default = _null_)|
 | subject | string | subject line of email |
 | body | string | body text of email (used as a template) |
 
@@ -86,7 +86,7 @@ Color: red-orange (#d65b1f) ![red-orange](http://www.social-inertia.com/images/c
 
 | name | type | description |
 |------|------|-------------|
-| url | string | location of page with document/petition that is being signed |
+| url* | string | location of page with document/petition that is being signed |
 | callback | string | url to send info to |
 | title | string | title of item to be signed |
 | description | string | description of what is being signed |
@@ -103,7 +103,7 @@ Color: <span style="color:blue">blue</span> (#76cc1e)![light blue](http://www.so
 | name | type | description |
 |------|------|-------------|
 | url | string | location of page with document/petition that is being signed |
-| callback | string | url to send info to |
+| callback* | string | url to send info to |
 
 
 ***
@@ -116,8 +116,8 @@ Color: <span style="color:blue">blue</span> (#)
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
-| callback | string | url to send callback info to |
+| url | string | location of page with more info on item |
+| callback* | string | url to send callback info to |
 | name | string | name of item to be purchased |
 | description | string | description of item |
 | images | mixed | (string) comma-separated list of image urls, or (array) an array of image urls |
@@ -136,15 +136,15 @@ Color: (#)
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
-| callback | string | url to send callback info to |
+| url | string | location of page with more info on item |
+| callback* | string | url to send callback info to |
 | title | string | name of event |
-| description* | string | description of item |
-| location* | string | address of event |
-| allDay* | binary | is this an all-day event? |
+| description | string | description of item |
+| location | string | address of event |
+| allDay* | binary | is this an all-day event? (default = _false_) |
 | startDate | datetime | start of event |
-| endDate* | datetime | end of event (optional if allDay is _true_) |
-| repeat* | string | repeat frequency |
+| endDate | datetime | end of event (optional if allDay is _true_) |
+| repeat* | string | repeat frequency (default = _once_) |
 
 ***
 
@@ -156,11 +156,11 @@ Color: (#)
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
-| callback | string | url to send callback info to |
-| name | string | name of item to be purchased |
-| description | string | description of item |
-| images | mixed | (string) comma-separated list of image urls, or (array) an array of image urls |
+| url | string | location of page with more info on item |
+| callback* | string | url to send callback info to |
+| name* | string | name of item to be purchased |
+| description* | string | description of item |
+| images* | mixed | (string) comma-separated list of image urls, or (array) an array of image urls |
 | options* | mixed | multi-dimensional array of options |
 
 **Return Data**
@@ -180,8 +180,8 @@ Color: dark teal (#0a697f)![dark teal](http://www.social-inertia.com/images/colo
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
-| callback | string | url to send callback info to |
+| url | string | location of page with more info on item |
+| callback* | string | url to send callback info to |
 
 **Return Data**
 
@@ -200,8 +200,8 @@ Color: dark teal (#0a697f)![dark teal](http://www.social-inertia.com/images/colo
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
-| callback | string | url to send callback info to |
+| url | string | location of page with more info on item |
+| callback* | string | url to send callback info to |
 
 **Return Data**
 
@@ -220,7 +220,7 @@ Color: dark teal (#0a697f)![dark teal](http://www.social-inertia.com/images/colo
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
+| url | string | location of page with more info on item |
 | user | [user object] | a user object containing the user's information |
 | callback | string | url to send callback info to |
 
@@ -241,11 +241,11 @@ Color: purple (#a04db7)![dark teal](http://www.social-inertia.com/images/color-a
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
-| question | string | question being asked |
-| responses | mixed | (string) a comma-delimited set of answers, or (array) an array of answers |
-| multiple | boolean | true or false can multiple responses be selected |
-| callback | string | url to send callback info to |
+| url | string | location of page with more info on item |
+| question* | string | question being asked |
+| responses* | mixed | (string) a comma-delimited set of answers, or (array) an array of answers |
+| multiple* | boolean | true or false can multiple responses be selected |
+| callback* | string | url to send callback info to |
 
 **Return Data**
 
@@ -266,7 +266,7 @@ Color: purple (#a04db7)![dark teal](http://www.social-inertia.com/images/color-a
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
+| url | string | location of page with more info on item |
 | title | string | title of survey being conducted |
 | questions | json | a json object of questions and valid response arrays. (See question array for more info.) |
 | callback | string | url to send return data |
@@ -278,7 +278,7 @@ Color: purple (#a04db7)![dark teal](http://www.social-inertia.com/images/color-a
 | title | string | title of the question |
 | type | string | what type of question is this |
 | question | string | text of the question |
-| responses* | mixed | optional, depending on question type. Array of possible values |
+| responses | mixed | optional, depending on question type. Array of possible values |
 
 **Example:**
 
@@ -311,8 +311,8 @@ Color: light blue (#1a6a7d) ![light blue](http://www.social-inertia.com/images/c
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of page with more info on item |
-| callback | string | url to send callback info to |
+| url | string | location of page with more info on item |
+| callback* | string | url to send callback info to |
 | options* | mixed | multi-dimensional array of options |
 
 **Return Data**
