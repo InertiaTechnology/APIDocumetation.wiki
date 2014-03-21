@@ -321,6 +321,28 @@ Color: light blue (#1a6a7d) ![light blue](http://www.social-inertia.com/images/c
 |------|------|-------------|
 | payment | [payment object] | a payment object containing either CC information, or some other method of payment |
 
+
+***
+
+### Volunteer
+
+Type: **_active_** - Used for registering to volunteer
+
+| name | type | description |
+|------|------|-------------|
+| url | string | location of page with more info on item |
+| callback* | string | url to send callback info to |
+
+**Return Data**
+
+| name | type | description |
+|------|------|-------------|
+| user | [user object] | a user object containing the info of the person signing up |
+
+
+***
+
+
 ### Download / Install
 
 Type: **_active_** - Used to add software to a system or get an app.
@@ -329,7 +351,7 @@ Color:
 
 | name | type | description |
 |------|------|-------------|
-| url* | string | location of item to be installed (.exe file, iTunes store link, Google Play link, etc...) |
+| url | string | location of item to be installed (.exe file, iTunes store link, Google Play link, etc...) |
 
 ## Social Actions
 
