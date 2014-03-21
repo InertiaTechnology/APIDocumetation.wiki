@@ -344,3 +344,7 @@ Type: **_active_** - Promote an item to your friends via Twitter.
 ### Share
 
 Type: **_active_** - Promote an item to your friends via Twitter.
+
+
+***
+\* = optional parameters
