@@ -1,4 +1,4 @@
-Each Atom has an action object associated with it...this is what a user can interact with. Action objects come in several different categories and in two flavors (types)&mdash;_active_ and _passive_.
+Each [Atom](/wiki/Terminology#atom) has an action object associated with it...this is what a user can interact with. Action objects come in several different categories and in two flavors (types)&mdash;_active_ and _passive_.
 
 **Active** action types have a callback url to send information related to taking the action (an example would be _buy_, which would require such things as a _payment object_, _address object_, _item_, etc...).
 
