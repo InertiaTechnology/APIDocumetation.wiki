@@ -1,6 +1,6 @@
 Each [Atom](Terminology#atom) has an action object ([Quark](Terminology#quark)) associated with it...this is what a user can interact with. Action objects come in several different flavors (types), and in two classes &mdash;_active_ and _passive_.
 
-**Active** action types have a callback url to send information related to taking the action (an example would be _buy_, which would require such things as a _payment object_, _address object_, _item_, etc...).
+**Active** action types have a callback url to send information related to taking the action (examples would include _vote_, which would require a _user object_, _yes/no response_, or _buy_, which would require such things as a _payment object_, _address object_, _item_, etc...).
 
 **Passive** action types do not send out information related to an action, rather, the user receives the information themselves (examples are _view_, _watch_, _learn_, etc...).
 
