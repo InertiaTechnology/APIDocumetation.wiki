@@ -1,8 +1,8 @@
 ## Requirements
 
-Include the **entire** body of your article, not a summary.
-Include (at least) one image per article, no less than 420px in width.
-Include an action section
+* Include the **entire** body of your article, not a summary.
+* Include (at least) one image per article, no less than 420px in width.
+* Include an action section
 
 To simplify RSS compatibility, Flipboard has leveraged the following widely-adopted open standards:
 
